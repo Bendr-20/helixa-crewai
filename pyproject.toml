@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "helixa-crewai"
+version = "0.1.0"
+description = "CrewAI tools for the Helixa agent credibility network"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "crewai>=0.80.0",
+    "crewai-tools>=0.14.0",
+    "requests>=2.28.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Bendr-20/helixa-crewai"
